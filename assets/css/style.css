@@ -1948,6 +1948,34 @@ content
   -webkit-box-shadow: 0 3px 8px 0 rgba(15, 15, 20, 0.2);
           box-shadow: 0 3px 8px 0 rgba(15, 15, 20, 0.2);
 }
+.art-timeline .art-timeline-content ul {
+  padding-left: 18px;
+  margin: 0 0 15px;
+}
+.art-timeline .art-timeline-content ul li {
+  list-style: disc;
+  margin-bottom: 8px;
+  color: #8c8c8e;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.art-timeline .art-timeline-content a {
+  color: #ffc107;
+}
+.art-info-bar .art-table ul li span {
+  max-width: 68%;
+  text-align: right;
+  font-size: 10px;
+  white-space: nowrap;
+}
+.art-info-bar .art-table ul li span a {
+  color: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.art-info-bar .art-table ul li span a:hover {
+  color: #ffc107;
+}
 .art-timeline .art-timeline-content:after {
   height: 10px;
   width: 10px;
